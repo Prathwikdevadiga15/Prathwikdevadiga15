@@ -1,8 +1,6 @@
 # 👋 Hi, I'm Prathwik H Devadiga
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20,24&height=180&section=header&text=Prathwik%20H%20Devadiga&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
-</p>
+<p align="center"><img src="assets/header.svg" width="100%" alt="Prathwik H Devadiga"></p>
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com/">
@@ -23,7 +21,7 @@
   <a href="https://www.linkedin.com/learning/certificates/20b4b478c1379b711060e0cc6137210f94cff5fdada36f14c0d357e9c5196acc?trk=share_certificate">
     <img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="prathwikhdevadiga@gmail.com">
+  <a href="mailto:prathwikhdevadiga@gmail.com">
     <img src="https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/Prathwikdevadiga15">
@@ -255,6 +253,24 @@ A conversational AI application capable of detecting sentiment and mood from use
 
 </details>
 
+<details>
+<summary><strong>🌐 HealthRipple AI</strong></summary>
+
+An explainable AI platform that forecasts medicine stockouts, simulates how a local shortage can spread across a healthcare supply network, and recommends redistribution. Built for Manipal Hackathon 2026; runs on synthetic data.
+
+**Stack:** Python · FastAPI · pandas · NetworkX · TypeScript · [Repository](https://github.com/Prathwikdevadiga15/Healthripple-ai)
+
+</details>
+
+<details>
+<summary><strong>🧭 Karnataka Yatra AI</strong></summary>
+
+An AI tourism platform for planning travel in Karnataka, with feasibility checks, grounded travel information, interactive route maps and Kannada–English access.
+
+[Repository](https://github.com/Prathwikdevadiga15/Karnataka-Yatra-ai) · [Live site](https://karnataka-yatra-live.vercel.app)
+
+</details>
+
 ---
 
 ## Experience
@@ -355,6 +371,12 @@ Worked on practical AI/ML applications involving NLP, chatbots, information retr
 
 ## GitHub Analytics
 
+<p align="center"><img src="assets/city.svg" width="100%" alt="3D contribution city"></p>
+
+<p align="center"><img src="assets/stats.svg" width="100%" alt="GitHub statistics"></p>
+
+<p align="center"><img src="assets/fish.svg" width="100%" alt="Fish eating empty contribution days"></p>
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Prathwikdevadiga15&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=6366F1&text_color=E5E7EB" height="180"/>
   <img src="https://streak-stats.demolab.com?user=Prathwikdevadiga15&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=6366F1&currStreakLabel=8B5CF6" height="180"/>
@@ -419,3 +441,4 @@ Open To:
   - Software Engineering Roles
   - Open Source Collaboration
   - Innovative AI Projects
+```
